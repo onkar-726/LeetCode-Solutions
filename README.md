@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
+| [2256-minimum-average-difference](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2540-minimum-common-value](https://github.com/onkar-726/LeetCode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/onkar-726/LeetCode-Solutions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [2256-minimum-average-difference](https://github.com/Onkar0726/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/onkar-726/LeetCode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
